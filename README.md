@@ -1,8 +1,4 @@
-# Project Blogs API
-
-Projeto realizado no módulo de Back-end durante o curso de Desenvolvimento Web pela [Trybe](https://www.betrybe.com/).
-
-## 📱 Projeto
+# 📱 Projeto
 
 Neste projeto foi desenvolvido uma aplicação em Node.js usando o pacote Sequelize para fazer um CRUD de posts, com endpoints seguindo os principios REST, para a produção de conteúdo para um blog! 
 
